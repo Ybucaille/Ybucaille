@@ -9,7 +9,7 @@
 │                                                              │
 │   SYSTEMS    · Linux · Virtualization · Containers           │
 │   AI         · Local LLMs · Agents · Tooling                 │
-│   DEV        · Python · FastAPI · TypeScript                  │
+│   DEV        · Python · FastAPI · TypeScript                 │
 │   CURRENT    · Building Nexus                                │
 │                                                              │
 │   France                                                     │
