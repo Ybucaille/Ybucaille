@@ -73,4 +73,5 @@ Side project: I publish the method as **Le Relais** (in French), with a free sta
 - **Contributors** on nativ64: [good first issues](https://github.com/Ybucaille/nativ64/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/yann-bucaille-235057230/) or at [bucaille.yann14@icloud.com](mailto:bucaille.yann14@icloud.com).
+
 Portfolio: [ybucaille.github.io](https://ybucaille.github.io)
