@@ -30,6 +30,8 @@ binary, a reference tool, a test suite.
 <a href="https://github.com/search?q=author%3AYbucaille+is%3Apr+is%3Amerged+-user%3AYbucaille&type=pullrequests#gh-dark-mode-only"><img src="assets/cards/upstream-dark.svg" width="49%" alt="Upstream: merged pull requests in uutils/coreutils (the Rust coreutils Ubuntu ships), Xbox2Windows shader translation and VaporStow."></a><a href="https://github.com/search?q=author%3AYbucaille+is%3Apr+is%3Amerged+-user%3AYbucaille&type=pullrequests#gh-light-mode-only"><img src="assets/cards/upstream-light.svg" width="49%" alt="Upstream: merged pull requests in uutils/coreutils (the Rust coreutils Ubuntu ships), Xbox2Windows shader translation and VaporStow."></a>
 </p>
 
+<sub>Clean-room and interoperability work only: no game files, no proprietary code, you bring your own copy.</sub>
+
 Also around: [livequill](https://github.com/Ybucaille/livequill) (edit a local site by asking any model),
 [le-son-du-doute](https://github.com/Ybucaille/le-son-du-doute) (hear a local LLM hesitate, note by note),
 [woofer](https://github.com/Ybucaille/woofer) (audio-reactive Wayland wallpaper),
@@ -58,6 +60,8 @@ no me: you'd be scrolling past a markdown table right now.
 - **Night loops.** Autonomous steps keep going overnight and stop on anything that needs a
   human decision.
 
+Side project: I publish the method as **Le Relais** (in French), with a free starter guide.
+
 <p align="center">
 <a href="https://ko-fi.com/pivuche#gh-dark-mode-only"><img src="assets/cards/kofi-dark.svg" width="98%" alt="Le Relais, my method packaged for Claude Code, on Ko-fi. Measured on my own sessions: a session that delegates the code ends around 80 to 130k tokens, one that does everything itself climbs to 215 to 344k. Free starter guide in French: Bien démarrer avec Claude."></a><a href="https://ko-fi.com/pivuche#gh-light-mode-only"><img src="assets/cards/kofi-light.svg" width="98%" alt="Le Relais, my method packaged for Claude Code, on Ko-fi. Measured on my own sessions: a session that delegates the code ends around 80 to 130k tokens, one that does everything itself climbs to 215 to 344k. Free starter guide in French: Bien démarrer avec Claude."></a>
 </p>
@@ -68,4 +72,5 @@ no me: you'd be scrolling past a markdown table right now.
 - **Freelance** work in the same areas
 - **Contributors** on nativ64: [good first issues](https://github.com/Ybucaille/nativ64/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
+Reach me on [LinkedIn](https://www.linkedin.com/in/yann-bucaille-235057230/) or at [bucaille.yann14@icloud.com](mailto:bucaille.yann14@icloud.com).
 Portfolio: [ybucaille.github.io](https://ybucaille.github.io)
