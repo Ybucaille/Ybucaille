@@ -1,194 +1,70 @@
 <div align="center">
 
-<pre>
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│                     Y A N N   B U C A I L L E                │
-│                                                              │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│   SYSTEMS    · Linux · Virtualization · Containers           │
-│   AI         · Local LLMs · Agents · Tooling                 │
-│   DEV        · Python · FastAPI · TypeScript                 │
-│   CURRENT    · Building Nexus                                │
-│                                                              │
-│   France                                                     │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-</pre>
-
-**Learning by building tools around Linux, automation and local AI.**
-
-![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-dark.svg" width="100%" alt="Two pixel crabs, an original and a rebuild, compared cell by cell until the diff goes dark: frame 2710/2710, identical. Yann Bucaille. I direct AI agents. Tests decide.">
+</picture>
 
 </div>
 
----
+I'm 23, I'm based in France, and I haven't written most of my code by hand for a while.
+I design systems projects, break them into steps an agent can finish, and decide when a
+step is done by checking it against something that can't be argued with: the original
+binary, a reference tool, a test suite.
 
-## About me
+## Proof, not promises
 
-I'm interested in Linux, infrastructure, automation and artificial intelligence.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nativ64-dark.svg"><a href="https://github.com/Ybucaille/nativ64"><img src="assets/cards/nativ64-light.svg" width="49%" alt="nativ64: Windows host APIs rewritten natively on Linux in Rust. 476 of 697 Windows functions it needs already rewritten natively, each tested on its own. An Xbox Series title boots, shows its setup screens and plays its intro video natively, no Wine, no Proton."></a></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/openkao2-dark.svg"><img src="assets/cards/openkao2-light.svg" width="49%" alt="OpenKao2, private: clean-room Rust reimplementation of the Kao the Kangaroo: Round 2 engine. Replays bit-identical to the original executable over 2,710 frames; 18,488 physics contacts match to the bit."></picture>
+</p>
 
-Most of what I learn comes from building personal projects, testing things, breaking them and figuring out why they broke.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/aegis-dark.svg"><a href="https://github.com/Ybucaille/aegis"><img src="assets/cards/aegis-light.svg" width="49%" alt="aegis: radiation-tolerant CubeSat firmware in Rust no_std. Survives 20,000 injected faults, in simulation."></a></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/c2pa-strip-dark.svg"><a href="https://github.com/Ybucaille/c2pa-strip"><img src="assets/cards/c2pa-strip-light.svg" width="49%" alt="c2pa-strip: removes C2PA Content Credentials from JPEG, PNG and WebP without touching a pixel, checked against the official c2patool."></a></picture>
+</p>
 
-I'm currently studying toward a **TSSR (Technicien Supérieur Systèmes et Réseaux)** qualification and looking for an apprenticeship where I can keep improving around Linux, infrastructure, automation and related technologies.
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/debian-rebuild-dark.svg"><a href="https://github.com/Ybucaille/debian-rebuild"><img src="assets/cards/debian-rebuild-light.svg" width="49%" alt="debian-rebuild: a hardened Debian 13 server built by script on KVM, destroyed and rebuilt in one command, then 22 tests. Lynis 84/100."></a></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/upstream-dark.svg"><a href="https://github.com/search?q=author%3AYbucaille+is%3Apr+is%3Amerged+-user%3AYbucaille&type=pullrequests"><img src="assets/cards/upstream-light.svg" width="49%" alt="Upstream: merged pull requests in uutils/coreutils (the Rust coreutils Ubuntu ships), Xbox2Windows shader translation and VaporStow."></a></picture>
+</p>
 
----
+Also around: [livequill](https://github.com/Ybucaille/livequill) (edit a local site by asking any model),
+[le-son-du-doute](https://github.com/Ybucaille/le-son-du-doute) (hear a local LLM hesitate, note by note),
+[woofer](https://github.com/Ybucaille/woofer) (audio-reactive Wayland wallpaper),
+[NexusOS](https://github.com/Ybucaille/NexusOS) (an Arch derivative built around local models)
+and **Nexus** (<picture><source media="(prefers-color-scheme: dark)" srcset="assets/redacted-dark.svg"><img src="assets/redacted-light.svg" height="20" align="top" alt="classified"></picture>).
 
-## Nexus
+## How I work
 
-My main personal project is **Nexus**.
+The agents type. I decide what gets built, how it gets checked, and when it's wrong.
 
-It started as a local AI assistant experiment and slowly became a larger project around:
+This page is an example. Claude drew every SVG on it, but the brief was mine and so were
+the corrections: I asked for real mockups instead of descriptions, turned the first
+kangaroo down twice, swapped a plain project table for these cards, and noticed that the
+animations would be over before anyone scrolled down to see them. Same model, same prompt,
+no me: you'd be scrolling past a markdown table right now.
 
-- persistent memory
-- local LLMs
-- tool usage
-- model routing
-- workspace context
-- plugins
-- execution traces
-- permissions and approvals
-- developer tooling
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/session-dark.svg"><img src="assets/session-light.svg" width="100%" alt="The session that built this page, as a two-pane terminal: on the left I give the direction (real mockups, redo the kangaroo, cards instead of a table, loop the animations, tone down the redaction), on the right a Sonnet worker logs each step it runs and each check that passes or fails."></picture>
 
-A simplified view:
+- **I write the spec and the check, agents write the code.** A step isn't done when it compiles,
+  it's done when the oracle says so.
+- **Short sessions, one handoff file.** Every session starts cold from a single `HANDOFF.md`
+  and leaves it rewritten for the next one, so nothing lives only in a context window.
+- **Workers execute, I review.** Cheaper models run the build-test-fix loops and report in a
+  few lines; I read the report and run one verification myself.
+- **Night loops.** Autonomous steps keep going overnight and stop on anything that needs a
+  human decision.
 
-```text
-perceive
-   ↓
-remember
-   ↓
-reason
-   ↓
-use tools
-   ↓
-act with permission
-```
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/kofi-dark.svg"><a href="https://ko-fi.com/pivuche"><img src="assets/cards/kofi-light.svg" width="98%" alt="Le Relais, my method packaged for Claude Code, on Ko-fi. Measured on my own sessions: a session that delegates the code ends around 80 to 130k tokens, one that does everything itself climbs to 215 to 344k. Free starter guide in French: Bien démarrer avec Claude."></a></picture>
+</p>
 
-The project is mainly a way for me to explore how local assistants can become more useful while staying understandable and controllable.
+## Open to
 
----
+- **Roles** in systems engineering, Rust, or AI agent tooling
+- **Freelance** work in the same areas
+- **Contributors** on nativ64: [good first issues](https://github.com/Ybucaille/nativ64/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
-## NexusOS
-
-A longer-term idea around Nexus is **NexusOS**.
-
-The goal is to experiment with what deeper integration between an assistant and a Linux system could look like.
-
-For now, it's mostly a direction I'm exploring rather than a finished project.
-
----
-
-## Other experiments
-
-### 🐋 Orca Compute
-
-A small environment I'm building to run and observe coding-agent workloads.
-
-I'm currently experimenting with:
-
-- SWE-bench cases
-- isolated runs
-- execution logs
-- failure detection
-- resource usage
-- scheduling
-
-### ♟ Nexus Chess
-
-A Nexus experiment around chess, self-play and ML training.
-
-It gives me a small environment to test things like:
-
-- simulation
-- training runs
-- replay
-- evaluation
-- observability
-
----
-
-## Systems lab
-
-Things I regularly use or experiment with:
-
-```text
-Arch Linux / Hyprland
-Linux administration
-Docker
-virtualization
-networking
-self-hosting
-remote development
-local inference
-automation
-```
-
-A lot of my projects start with:
-
-> "I wonder if I can make this work."
-
-And usually continue with:
-
-> "why did I do this to myself?"
-
----
-
-## Stack
-
-### Systems
-
-![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### Development
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-
-### AI
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-
----
-
-## Current interests
-
-```text
-local AI                 ███████████████░░░░░
-agentic systems          ██████████████░░░░░░
-Linux / infrastructure   █████████████░░░░░░░
-automation               ████████████░░░░░░░░
-systems architecture     ███████████░░░░░░░░░
-cybersecurity            █████████░░░░░░░░░░░
-```
-
-Mostly learning through experiments and personal projects.
-
----
-
-## Links
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-ybucaille.github.io-111111?style=for-the-badge&logo=firefox&logoColor=white)](https://ybucaille.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yann%20Bucaille-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yann-bucaille-235057230)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Pivuche-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Pivuche)
-
----
-
-<div align="center">
-
-<pre>
-build → break → understand → rebuild
-</pre>
-
-</div>
+Portfolio: [ybucaille.github.io](https://ybucaille.github.io)

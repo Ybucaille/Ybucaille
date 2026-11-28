@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="upstream: Merged upstream.">
+<style>
+text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;fill:#1f2328}
+.dim{fill:#59636e} .acc{fill:#1a7f37} .red{fill:#cf222e}
+.f{opacity:0;animation:fade .45s ease-out both}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+.s{opacity:0;animation:show .01s both}
+.b{opacity:0;animation:blk .5s both}
+@keyframes blk{0%{opacity:0}1%,99%{opacity:1}100%{opacity:0}}
+.ic{transform-box:fill-box;transform-origin:50% 50%;opacity:0;animation:pop .4s cubic-bezier(.2,1.6,.4,1) both}@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}@keyframes k0{0%{opacity:0;transform:scale(.3)}2.5%{opacity:0;transform:scale(.3)}4.5%{opacity:1;transform:none}100%{opacity:1;transform:none}}@keyframes k1{0%{opacity:0;transform:translateY(4px)}3.5%{opacity:0;transform:translateY(4px)}5.75%{opacity:1;transform:none}100%{opacity:1;transform:none}}@keyframes k2{0%{opacity:0;transform:translateY(4px)}4.5%{opacity:0;transform:translateY(4px)}6.75%{opacity:1;transform:none}100%{opacity:1;transform:none}}@keyframes k3{0%{opacity:0;transform:scale(.3)}8%{opacity:0;transform:scale(.3)}10%{opacity:1;transform:none}100%{opacity:1;transform:none}}@keyframes k4{0%{opacity:0;transform:translateY(4px)}9%{opacity:0;transform:translateY(4px)}11.25%{opacity:1;transform:none}100%{opacity:1;transform:none}}@keyframes k5{0%{opacity:0;transform:translateY(4px)}10%{opacity:0;transform:translateY(4px)}12.25%{opacity:1;transform:none}100%{opacity:1;transform:none}}@keyframes k6{0%{opacity:0;transform:scale(.3)}13.5%{opacity:0;transform:scale(.3)}15.5%{opacity:1;transform:none}100%{opacity:1;transform:none}}@keyframes k7{0%{opacity:0;transform:translateY(4px)}14.5%{opacity:0;transform:translateY(4px)}16.75%{opacity:1;transform:none}100%{opacity:1;transform:none}}@keyframes k8{0%{opacity:0;transform:translateY(4px)}15.5%{opacity:0;transform:translateY(4px)}17.75%{opacity:1;transform:none}100%{opacity:1;transform:none}}.a0{animation:k0 20s cubic-bezier(.2,1.6,.4,1) infinite !important}.a1{animation:k1 20s ease-out infinite !important}.a2{animation:k2 20s ease-out infinite !important}.a3{animation:k3 20s cubic-bezier(.2,1.6,.4,1) infinite !important}.a4{animation:k4 20s ease-out infinite !important}.a5{animation:k5 20s ease-out infinite !important}.a6{animation:k6 20s cubic-bezier(.2,1.6,.4,1) infinite !important}.a7{animation:k7 20s ease-out infinite !important}.a8{animation:k8 20s ease-out infinite !important}.cyc{animation:cyc 20s linear infinite}@keyframes cyc{0%{opacity:0}2.500%,98.000%{opacity:1}100%{opacity:0}}</style>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<g class="cyc">
+<text x="24" y="46" font-size="28" font-weight="700" >upstream</text>
+<text x="24" y="76" font-size="17" class="dim" >Merged upstream.</text>
+<g transform="translate(24,105)"><g class="ic a0" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round"><circle cx="6" cy="5" r="4"/><circle cx="6" cy="29" r="4"/><circle cx="26" cy="17" r="4"/><path d="M6,9 V25 M6,15 C6,18 14,17 22,17"/></g></g><text x="76" y="120" font-size="22" font-weight="700" class="f a1">uutils/coreutils</text>
+<text x="76" y="142" font-size="17" class="f dim a1">the Rust coreutils Ubuntu ships</text>
+<text x="576" y="132" font-size="26" font-weight="700" text-anchor="end" class="f acc a2">3 merged</text>
+<line x1="24" y1="154" x2="576" y2="154" stroke="#d0d7de"/><g transform="translate(24,171)"><g class="ic a3" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round"><circle cx="6" cy="5" r="4"/><circle cx="6" cy="29" r="4"/><circle cx="26" cy="17" r="4"/><path d="M6,9 V25 M6,15 C6,18 14,17 22,17"/></g></g><text x="76" y="186" font-size="22" font-weight="700" class="f a4">Xbox2Windows</text>
+<text x="76" y="208" font-size="17" class="f dim a4">shader translation</text>
+<text x="576" y="198" font-size="26" font-weight="700" text-anchor="end" class="f acc a5">13 merged</text>
+<line x1="24" y1="220" x2="576" y2="220" stroke="#d0d7de"/><g transform="translate(24,237)"><g class="ic a6" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round"><circle cx="6" cy="5" r="4"/><circle cx="6" cy="29" r="4"/><circle cx="26" cy="17" r="4"/><path d="M6,9 V25 M6,15 C6,18 14,17 22,17"/></g></g><text x="76" y="262" font-size="22" font-weight="700" class="f a7">VaporStow</text>
+<text x="576" y="264" font-size="26" font-weight="700" text-anchor="end" class="f acc a8">2 merged</text>
+</g>
+</svg>
