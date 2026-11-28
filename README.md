@@ -16,25 +16,26 @@ binary, a reference tool, a test suite.
 ## Proof, not promises
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nativ64-dark.svg"><a href="https://github.com/Ybucaille/nativ64"><img src="assets/cards/nativ64-light.svg" width="49%" alt="nativ64: Windows host APIs rewritten natively on Linux in Rust. 476 of 697 Windows functions it needs already rewritten natively, each tested on its own. An Xbox Series title boots, shows its setup screens and plays its intro video natively, no Wine, no Proton."></a></picture>
+<a href="https://github.com/Ybucaille/nativ64#gh-dark-mode-only"><img src="assets/cards/nativ64-dark.svg" width="49%" alt="nativ64: Windows host APIs rewritten natively on Linux in Rust. 476 of 697 Windows functions it needs already rewritten natively, each tested on its own. An Xbox Series title boots, shows its setup screens and plays its intro video natively, no Wine, no Proton."></a><a href="https://github.com/Ybucaille/nativ64#gh-light-mode-only"><img src="assets/cards/nativ64-light.svg" width="49%" alt="nativ64: Windows host APIs rewritten natively on Linux in Rust. 476 of 697 Windows functions it needs already rewritten natively, each tested on its own. An Xbox Series title boots, shows its setup screens and plays its intro video natively, no Wine, no Proton."></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/openkao2-dark.svg"><img src="assets/cards/openkao2-light.svg" width="49%" alt="OpenKao2, private: clean-room Rust reimplementation of the Kao the Kangaroo: Round 2 engine. Replays bit-identical to the original executable over 2,710 frames; 18,488 physics contacts match to the bit."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/aegis-dark.svg"><a href="https://github.com/Ybucaille/aegis"><img src="assets/cards/aegis-light.svg" width="49%" alt="aegis: radiation-tolerant CubeSat firmware in Rust no_std. Survives 20,000 injected faults, in simulation."></a></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/c2pa-strip-dark.svg"><a href="https://github.com/Ybucaille/c2pa-strip"><img src="assets/cards/c2pa-strip-light.svg" width="49%" alt="c2pa-strip: removes C2PA Content Credentials from JPEG, PNG and WebP without touching a pixel, checked against the official c2patool."></a></picture>
+<a href="https://github.com/Ybucaille/aegis#gh-dark-mode-only"><img src="assets/cards/aegis-dark.svg" width="49%" alt="aegis: radiation-tolerant CubeSat firmware in Rust no_std. Survives 20,000 injected faults, in simulation."></a><a href="https://github.com/Ybucaille/aegis#gh-light-mode-only"><img src="assets/cards/aegis-light.svg" width="49%" alt="aegis: radiation-tolerant CubeSat firmware in Rust no_std. Survives 20,000 injected faults, in simulation."></a>
+<a href="https://github.com/Ybucaille/c2pa-strip#gh-dark-mode-only"><img src="assets/cards/c2pa-strip-dark.svg" width="49%" alt="c2pa-strip: removes C2PA Content Credentials from JPEG, PNG and WebP without touching a pixel, checked against the official c2patool."></a><a href="https://github.com/Ybucaille/c2pa-strip#gh-light-mode-only"><img src="assets/cards/c2pa-strip-light.svg" width="49%" alt="c2pa-strip: removes C2PA Content Credentials from JPEG, PNG and WebP without touching a pixel, checked against the official c2patool."></a>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/debian-rebuild-dark.svg"><a href="https://github.com/Ybucaille/debian-rebuild"><img src="assets/cards/debian-rebuild-light.svg" width="49%" alt="debian-rebuild: a hardened Debian 13 server built by script on KVM, destroyed and rebuilt in one command, then 22 tests. Lynis 84/100."></a></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/upstream-dark.svg"><a href="https://github.com/search?q=author%3AYbucaille+is%3Apr+is%3Amerged+-user%3AYbucaille&type=pullrequests"><img src="assets/cards/upstream-light.svg" width="49%" alt="Upstream: merged pull requests in uutils/coreutils (the Rust coreutils Ubuntu ships), Xbox2Windows shader translation and VaporStow."></a></picture>
+<a href="https://github.com/Ybucaille/debian-rebuild#gh-dark-mode-only"><img src="assets/cards/debian-rebuild-dark.svg" width="49%" alt="debian-rebuild: a hardened Debian 13 server built by script on KVM, destroyed and rebuilt in one command, then 22 tests. Lynis 84/100."></a><a href="https://github.com/Ybucaille/debian-rebuild#gh-light-mode-only"><img src="assets/cards/debian-rebuild-light.svg" width="49%" alt="debian-rebuild: a hardened Debian 13 server built by script on KVM, destroyed and rebuilt in one command, then 22 tests. Lynis 84/100."></a>
+<a href="https://github.com/search?q=author%3AYbucaille+is%3Apr+is%3Amerged+-user%3AYbucaille&type=pullrequests#gh-dark-mode-only"><img src="assets/cards/upstream-dark.svg" width="49%" alt="Upstream: merged pull requests in uutils/coreutils (the Rust coreutils Ubuntu ships), Xbox2Windows shader translation and VaporStow."></a><a href="https://github.com/search?q=author%3AYbucaille+is%3Apr+is%3Amerged+-user%3AYbucaille&type=pullrequests#gh-light-mode-only"><img src="assets/cards/upstream-light.svg" width="49%" alt="Upstream: merged pull requests in uutils/coreutils (the Rust coreutils Ubuntu ships), Xbox2Windows shader translation and VaporStow."></a>
 </p>
 
 Also around: [livequill](https://github.com/Ybucaille/livequill) (edit a local site by asking any model),
 [le-son-du-doute](https://github.com/Ybucaille/le-son-du-doute) (hear a local LLM hesitate, note by note),
 [woofer](https://github.com/Ybucaille/woofer) (audio-reactive Wayland wallpaper),
-[NexusOS](https://github.com/Ybucaille/NexusOS) (an Arch derivative built around local models)
-and **Nexus** (<picture><source media="(prefers-color-scheme: dark)" srcset="assets/redacted-dark.svg"><img src="assets/redacted-light.svg" height="20" align="top" alt="classified"></picture>).
+[NexusOS](https://github.com/Ybucaille/NexusOS) (an Arch derivative built around local models).
+
+And one I keep to myself: **Nexus** (<picture><source media="(prefers-color-scheme: dark)" srcset="assets/redacted-dark.svg"><img src="assets/redacted-light.svg" height="20" align="top" alt="classified"></picture>).
 
 ## How I work
 
@@ -58,7 +59,7 @@ no me: you'd be scrolling past a markdown table right now.
   human decision.
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/kofi-dark.svg"><a href="https://ko-fi.com/pivuche"><img src="assets/cards/kofi-light.svg" width="98%" alt="Le Relais, my method packaged for Claude Code, on Ko-fi. Measured on my own sessions: a session that delegates the code ends around 80 to 130k tokens, one that does everything itself climbs to 215 to 344k. Free starter guide in French: Bien démarrer avec Claude."></a></picture>
+<a href="https://ko-fi.com/pivuche#gh-dark-mode-only"><img src="assets/cards/kofi-dark.svg" width="98%" alt="Le Relais, my method packaged for Claude Code, on Ko-fi. Measured on my own sessions: a session that delegates the code ends around 80 to 130k tokens, one that does everything itself climbs to 215 to 344k. Free starter guide in French: Bien démarrer avec Claude."></a><a href="https://ko-fi.com/pivuche#gh-light-mode-only"><img src="assets/cards/kofi-light.svg" width="98%" alt="Le Relais, my method packaged for Claude Code, on Ko-fi. Measured on my own sessions: a session that delegates the code ends around 80 to 130k tokens, one that does everything itself climbs to 215 to 344k. Free starter guide in French: Bien démarrer avec Claude."></a>
 </p>
 
 ## Open to
